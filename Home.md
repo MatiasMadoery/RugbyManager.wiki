@@ -1,3 +1,3 @@
-Welcome to the RugbyManager wiki!
+RugbyManager wiki!
 
 *[[Documentación de la Base de Datos]]
